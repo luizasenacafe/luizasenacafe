@@ -79,7 +79,7 @@ function render(d) {
   const xp = hi > lo ? (s.total - lo) / (hi - lo) : 0;
   const sum = d.langs.reduce((a, [, v]) => a + v, 0) || 1;
   const top = d.langs.slice(0, 5).map(([n, v]) => [n, (v / sum) * 100]);
-  const W = 880, H = 330, RED = "#e11d2e", INK = "#f4f4f5", SIL = "#b9b9be", DIM = "#6a6a70", LINE = "#26262a";
+  const W = 880, H = 330, RED = "#d4a94a", INK = "#dce7e5", SIL = "#a3bcbe", DIM = "#5a7074", LINE = "#1f2c2f", GREEN = "#86d17f";
   const mono = `ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace`;
   const sans = `'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif`;
 
@@ -104,24 +104,25 @@ function render(d) {
     const y = 110 + i * 40, w = Math.max(3, (p / 100) * bw);
     return `<g transform="translate(${bx} ${y})"><text font-family="${mono}" font-size="11.5" fill="${SIL}">${esc(n)}</text>
 <text x="${bw}" text-anchor="end" font-family="${mono}" font-size="11.5" fill="${DIM}">${p.toFixed(1).replace(".", ",")}%</text>
-<rect y="9" width="${bw}" height="7" rx="1" fill="#141417"/>
-<rect class="bar" style="animation-delay:${i * 0.12}s" y="9" width="${w.toFixed(1)}" height="7" rx="1" fill="${i === 0 ? RED : ["#f4f4f5", "#b9b9be", "#8a8a90", "#5f5f66"][i - 1]}"/></g>`;
+<rect y="9" width="${bw}" height="7" rx="1" fill="#121b1e"/>
+<rect class="bar" style="animation-delay:${i * 0.12}s" y="9" width="${w.toFixed(1)}" height="7" rx="1" fill="${i === 0 ? RED : ["#dce7e5", "#a3bcbe", "#7fa3a8", "#4f6a6e"][i - 1]}"/></g>`;
   }).join("") : `<text x="${bx}" y="130" font-family="${mono}" font-size="11.5" fill="${DIM}">sem dados de linguagem</text>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Status do GitHub: ${fmt(s.total)} contribuições, streak atual ${s.current}, maior streak ${s.longest}">
-<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".03"/></pattern></defs>
+<defs><pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.1" fill="#a9d6dc" opacity=".075"/></pattern></defs>
 <style>.bar{transform-origin:0 0;animation:g 1.1s cubic-bezier(.2,.8,.2,1) both}@keyframes g{from{transform:scaleX(0)}}
-.xp{transform-origin:40px 0;animation:g 1.4s cubic-bezier(.2,.8,.2,1) both}.dot{animation:b 1.6s steps(1) infinite}@keyframes b{50%{opacity:.15}}
-@media (prefers-reduced-motion:reduce){.bar,.xp,.dot{animation:none}}</style>
-<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="#08080a" stroke="${LINE}"/>
+.xp{transform-origin:40px 0;animation:g 1.4s cubic-bezier(.2,.8,.2,1) both}.dot{animation:b 1.6s steps(1) infinite}@keyframes b{50%{opacity:.15}}.ecg{stroke-dasharray:100;animation:e 3.4s linear infinite}@keyframes e{from{stroke-dashoffset:100}to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.bar,.xp,.dot,.ecg{animation:none}}</style>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="#0a0f11" stroke="${LINE}"/>
 <rect width="${W}" height="${H}" rx="12" fill="url(#scan)"/>
-<g fill="none" stroke="#4a4a50" stroke-width="1.5"><path d="M14 34 V14 H34"/><path d="M${W - 34} 14 H${W - 14} V34"/><path d="M14 ${H - 34} V${H - 14} H34"/><path d="M${W - 34} ${H - 14} H${W - 14} V${H - 34}"/></g>
-<text x="40" y="50" font-family="${mono}" font-size="12" letter-spacing="3" fill="${SIL}">STATUS <tspan fill="${DIM}">// @${esc(login)}</tspan></text>
+<g fill="none" stroke="#3a4f53" stroke-width="1.5"><path d="M14 34 V14 H34"/><path d="M${W - 34} 14 H${W - 14} V34"/><path d="M14 ${H - 34} V${H - 14} H34"/><path d="M${W - 34} ${H - 14} H${W - 14} V${H - 34}"/></g>
+<text x="40" y="50" font-family="${mono}" font-size="12" letter-spacing="3" fill="${SIL}">CONDIÇÃO <tspan fill="${DIM}">// @${esc(login)}</tspan></text>
 <text x="40" y="74" font-family="${mono}" font-size="12" font-weight="700" fill="${RED}">LV ${level}</text>
-<rect x="100" y="66" width="390" height="6" rx="1" fill="#141417"/>
+<rect x="100" y="66" width="390" height="6" rx="1" fill="#121b1e"/>
 <g transform="translate(60 0)"><rect class="xp" x="40" y="66" width="${(xp * 390).toFixed(1)}" height="6" rx="1" fill="${RED}"/></g>
 <text x="528" y="74" text-anchor="end" font-family="${mono}" font-size="9.5" fill="${DIM}">XP</text>
-<circle class="dot" cx="${W - 44}" cy="46" r="4" fill="${RED}"/><text x="${W - 56}" y="50" text-anchor="end" font-family="${mono}" font-size="10.5" letter-spacing="2" fill="${DIM}">LIVE</text>
+<circle class="dot" cx="${W - 44}" cy="46" r="4" fill="${GREEN}"/><text x="${W - 56}" y="50" text-anchor="end" font-family="${mono}" font-size="10.5" letter-spacing="2" fill="${GREEN}">FINE</text>
+<path class="ecg" pathLength="100" transform="translate(${W - 190} 46)" d="M0 0 h14 l3 -4 3 4 h6 l3 5 4 -22 4 27 3 -10 h8 l4 -5 5 5 h14" fill="none" stroke="${GREEN}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
 ${bigSvg}
 <path d="M40 206 H528" stroke="${LINE}"/>
 ${rowSvg}
@@ -138,6 +139,6 @@ try {
 } catch (e) {
   // Sem dados: grava um painel "sem sinal" para o README não ficar com imagem quebrada.
   console.error(e);
-  writeFileSync(out, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120" role="img" aria-label="Status indisponível no momento"><rect x=".5" y=".5" width="879" height="119" rx="12" fill="#08080a" stroke="#26262a"/><text x="440" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="4" fill="#6a6a70">SEM SINAL // TENTANDO RECONECTAR</text></svg>`);
+  writeFileSync(out, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120" role="img" aria-label="Status indisponível no momento"><rect x=".5" y=".5" width="879" height="119" rx="12" fill="#0a0f11" stroke="#1f2c2f"/><text x="440" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="4" fill="#5a7074">SEM SINAL // TENTANDO RECONECTAR</text></svg>`);
   process.exitCode = 1;
 }

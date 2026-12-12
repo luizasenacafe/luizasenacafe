@@ -1,30 +1,30 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hello, World — engenheira de prompts, treinadora de IA e desenvolvedora. Computação, Inteligência Artificial e Física." />
+<img src="assets/header.svg" width="100%" alt="Capítulo 1: Hello, World — engenheira de prompts, treinadora de IA e desenvolvedora. Computação, Inteligência Artificial e Física." />
 
 <img src="assets/titles/intro.svg" width="880" alt=">_ transformando prompts, código e física em coisas que funcionam" />
 
-<a href="https://luizasenacafe.github.io/"><img src="https://img.shields.io/badge/PORTFÓLIO-e11d2e?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/luiza-sena-5645913a7/"><img src="https://img.shields.io/badge/LINKEDIN-0a0a0c?style=for-the-badge&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:luiizan12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0a0c?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail" /></a>
-<a href="https://www.youtube.com/@shinnnji22"><img src="https://img.shields.io/badge/LUIZOMÉTRICO-0a0a0c?style=for-the-badge&amp;logo=youtube&amp;logoColor=e11d2e" alt="Canal Luizométrico no YouTube" /></a>
+<a href="https://luizasenacafe.github.io/"><img src="https://img.shields.io/badge/PORTFÓLIO-d4a94a?style=for-the-badge&amp;logo=github&amp;logoColor=0a0f11" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/luiza-sena-5645913a7/"><img src="https://img.shields.io/badge/LINKEDIN-0a0f11?style=for-the-badge&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:luiizan12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0a0f11?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail" /></a>
+<a href="https://www.youtube.com/@shinnnji22"><img src="https://img.shields.io/badge/LUIZOMÉTRICO-0a0f11?style=for-the-badge&amp;logo=youtube&amp;logoColor=d4a94a" alt="Canal Luizométrico no YouTube" /></a>
 
 </div>
 
-## <img src="assets/titles/about.svg" width="880" alt="01 / Sobre" />
+## <img src="assets/titles/about.svg" width="880" alt="01 / Sobre — dossiê da agente" />
 
 <p align="center">
-  <img src="assets/about-card.svg" width="880" alt="Sou engenheira de prompts e treinadora de IA. Avalio respostas de grandes modelos de linguagem, anoto dados e documento critérios técnicos. Fora do expediente, construo aplicações e estudo o que faz o universo funcionar. Classe: engenheira de prompts e treinadora de IA. Ofício: crio e testo prompts, reviso respostas e caço padrões de falha e vieses em IA. Forja: aplicações web e desktop, com foco em IA local e privacidade. Grimórios: Ciência da Computação, IA e Aprendizado de Máquina, Física. Busca: IA para descoberta científica, física computacional e computação quântica. Combustível: café, animes e boss fights contra questões de cálculo." />
+  <img src="assets/about-card.svg" width="880" alt="Sou engenheira de prompts e treinadora de IA. Avalio respostas de grandes modelos de linguagem, anoto dados e documento critérios técnicos. Fora do expediente, construo aplicações e estudo o que faz o universo funcionar. Condição: fine, café em dia. Agente: engenheira de prompts e treinadora de IA. Missão: crio e testo prompts, reviso respostas e caço padrões de falha e vieses em IA. Oficina: aplicações web e desktop, com foco em IA local e privacidade. Arquivos: Ciência da Computação, IA e Aprendizado de Máquina, Física. Objetivo: IA para descoberta científica, física computacional e computação quântica. Itens de cura: café, animes e boss fights contra questões de cálculo." />
 </p>
 
-## <img src="assets/titles/skills.svg" width="880" alt="02 / Arsenal" />
+## <img src="assets/titles/skills.svg" width="880" alt="02 / Arsenal — maleta" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,html,css,react,electron,vite,sqlite,mysql,git,github,linux&amp;theme=dark&amp;perline=15" alt="Python, JavaScript, TypeScript, C, C++, HTML, CSS, React, Electron, Vite, SQLite, MySQL, Git, GitHub e Linux" />
+  <img src="assets/case.svg" width="880" alt="Maleta de equipamentos com todos os espaços ocupados: Python, JavaScript, TypeScript, React, Electron, HTML, CSS, C, C++, Vite, SQLite, MySQL, Git, GitHub, Linux e café" />
 </p>
 
 <p align="center">
-  <img src="assets/titles/epi-skills.svg" width="880" alt="Cada ferramenta, uma lâmina" />
+  <img src="assets/titles/epi-skills.svg" width="880" alt="Cada ferramenta no seu espaço da maleta" />
 </p>
 
 ◆ **IA E DADOS**<br>
@@ -39,28 +39,28 @@
 ◆ **FERRAMENTAS**<br>
 <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Linux CLI</kbd>
 
-◆ **EM TREINAMENTO**<br>
+◆ **EM APRIMORAMENTO**<br>
 <kbd>Machine learning</kbd> <kbd>Cibersegurança</kbd> <kbd>IA + ciências físicas</kbd>
 
-## <img src="assets/titles/projects.svg" width="880" alt="03 / Missões" />
+## <img src="assets/titles/projects.svg" width="880" alt="03 / Missões — pedidos do mercador" />
 
 <p align="center">
-  <img src="assets/titles/epi-projects.svg" width="880" alt="Missões em andamento" />
+  <img src="assets/titles/epi-projects.svg" width="880" alt="O que vai levar, forasteiro?" />
 </p>
 
-| Missão | Briefing |
+| Pedido | Briefing |
 | :--- | :--- |
 | ◆ **[Betelgeuse A.I.](https://github.com/luizasenacafe/Aurora_AI)** | Aplicação desktop de IA local e privada: conecta modelos baixados no LM Studio e roda tudo no próprio computador ou em um servidor próprio, com prompts e conversas sob o controle de quem usa. |
 | ◆ **[Random Animes](https://luizasenacafe.github.io/random_animes/)** | Aplicação web para descobrir animes e mangás, com filtros por gênero e modos de navegação separados. |
-| ◆ **[Portfólio](https://luizasenacafe.github.io/)** | Meu quartel-general: projetos, experiência, formação e conteúdo em um só lugar. |
+| ◆ **[Portfólio](https://luizasenacafe.github.io/)** | Minha sala segura: projetos, experiência, formação e conteúdo em um só lugar. |
 
-## <img src="assets/titles/learning.svg" width="880" alt="04 / Formação" />
+## <img src="assets/titles/learning.svg" width="880" alt="04 / Formação — aprimoramentos" />
 
 <p align="center">
-  <img src="assets/titles/epi-learning.svg" width="880" alt="Três graduações, três pontos de vista" />
+  <img src="assets/titles/epi-learning.svg" width="880" alt="Três aprimoramentos em andamento" />
 </p>
 
-<p align="center"><em>Construir sistemas, entender inteligência artificial e investigar o mundo físico.</em></p>
+<p align="center"><em>Três graduações, três pontos de vista: construir sistemas, entender inteligência artificial e investigar o mundo físico.</em></p>
 
 ◆ **Ciência da Computação** <br><sub>UNINTER · em andamento, conclusão prevista em 2030</sub>
 
@@ -70,7 +70,7 @@
 
 
 <details>
-<summary><strong>📜 Experiência e certificações</strong></summary>
+<summary><strong>🗂️ Histórico de campo: experiência e certificações</strong></summary>
 
 ### Experiência
 
@@ -89,15 +89,15 @@
 
 </details>
 
-## <img src="assets/titles/stats.svg" width="880" alt="05 / Status" />
+## <img src="assets/titles/stats.svg" width="880" alt="05 / Status — condição" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/luizasenacafe/luizasenacafe/pacman-output/hud.svg" width="880" alt="Painel de status: contribuições, streaks e linguagens mais usadas no GitHub" />
+  <img src="https://raw.githubusercontent.com/luizasenacafe/luizasenacafe/pacman-output/hud.svg" width="880" alt="Monitor de condição: contribuições, streaks e linguagens mais usadas no GitHub" />
 </p>
 
-## <img src="assets/titles/arcade.svg" width="880" alt="06 / Arcade" />
+## <img src="assets/titles/arcade.svg" width="880" alt="06 / Galeria de tiro" />
 
-<p align="center">Cada contribuição, um inimigo a menos. Meu histórico em modo Galaga.</p>
+<p align="center">Cada contribuição, um alvo a menos. Meu histórico de commits na galeria de tiro.</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luizasenacafe/luizasenacafe/pacman-output/galaga-contribution-graph-dark.svg">
@@ -105,11 +105,11 @@
   <img alt="Arcade Galaga animado com minhas contribuições no GitHub" src="https://raw.githubusercontent.com/luizasenacafe/luizasenacafe/pacman-output/galaga-contribution-graph.svg">
 </picture>
 
-## <img src="assets/titles/contact.svg" width="880" alt="07 / Contato" />
+## <img src="assets/titles/contact.svg" width="880" alt="07 / Contato — rádio" />
 
 <div align="center">
 
-<img src="assets/titles/epi-contact.svg" width="880" alt="O canal está aberto" />
+<img src="assets/titles/epi-contact.svg" width="880" alt="Canal aberto. Câmbio." />
 
 <p><em>IA, ciência, desenvolvimento ou uma boa recomendação de anime.</em></p>
 
@@ -123,13 +123,13 @@
 
 <img src="assets/divider.svg" width="880" alt="" />
 
-<img src="assets/footer.svg" width="100%" alt="Game over? Nunca. Continue." />
+<img src="assets/footer.svg" width="100%" alt="Game over? Nunca. Continuar." />
 
 </div>
 
 <details>
 <summary>Créditos</summary>
 
-Banners, títulos e painel de status criados para este perfil. Fontes das artes: Pirata One, Oswald, Cormorant Garamond e JetBrains Mono (SIL Open Font License). Ícones de tecnologia: [Skill Icons](https://skillicons.dev/). Badges: [Shields.io](https://shields.io/). Arcade: [pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph).
+Banners, títulos, maleta e painel de status são artes originais criadas para este perfil (geradas por `tools/build_assets.py`), em homenagem de fã ao clima de survival horror; nenhum asset oficial de jogo é usado. Fontes das artes: Cinzel, Oswald e JetBrains Mono (SIL Open Font License) e Special Elite (Apache 2.0). Badges: [Shields.io](https://shields.io/). Arcade: [pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph).
 
 </details>
